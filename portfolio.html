@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- =====================================================
+       Basic Page Information
+  ================================================== -->
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#080808">
+
+  <meta name="description"
+    content="Explore website, web application, mobile app, AI automation, and software project concepts by Abucer Prequer Tech Pvt. Ltd.">
+
+  <meta name="robots" content="index, follow">
+
+  <meta name="author" content="Abucer Prequer Tech">
+
+
+  <!-- =====================================================
+       Open Graph
+  ===================================================== -->
+
+  <meta property="og:title" content="Portfolio | Abucer Prequer Tech">
+
+  <meta property="og:description"
+    content="Explore digital product and technology project concepts from Abucer Prequer Tech">
+
+  <meta property="og:type" content="website">
+
+
+  <!-- =====================================================
+       Page Title
+  ===================================================== -->
+
+  <title>
+    Portfolio | Abucer Prequer Tech
+  </title>
+
+
+  <!-- =====================================================
+       Fonts
+  ===================================================== -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap">
+
+  <!-- =======================================================
+     Stylesheets
+  ======================================================= -->
+
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <link rel="stylesheet" href="assets/css/animations.css">
+
+
+  <!-- =====================================================
+       Favicon
+       ===================================================== -->
+
+  <link rel="icon" type="image/png" href="assets/icons/favicon-32.png" sizes="32x32">
+
+  <link rel="stylesheet" href="assets/css/redesign.css">
+</head>
+
+
+<body>
+
+  <!-- =====================================================
+       Header
+       ===================================================== -->
+
+  <header class="site-header" id="site-header">
+
+    <div class="container header-inner">
+
+
+      <!-- Logo -->
+
+      <!-- REPLACE: पुराने text-logo block को इस image-logo block से replace करें -->
+
+      <a href="index.html" class="site-logo" aria-label="Abucer Prequer Tech Home">
+        <img src="assets/images/logo/abucer-prequer-logo-transparent.png" alt="Abucer Prequer Tech"
+          class="site-logo-image">
+      </a>
+
+
+      <!-- Navigation -->
+
+      <nav class="main-navigation" aria-label="Main Navigation">
+
+        <div id="nav-list" class="nav-list">
+        </div>
+
+      </nav>
+
+
+      <!-- Mobile Menu -->
+
+      <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open navigation menu"
+        aria-expanded="false" aria-controls="nav-list">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- =====================================================
+       Main Content
+       ===================================================== -->
+
+  <main id="main-content">
+
+
+    <!-- ===================================================
+         Portfolio Hero
+         =================================================== -->
+
+    <section class="page-hero section" id="portfolio-top">
+
+      <div class="container">
+
+        <div class="page-hero-content reveal-ready">
+
+          <span class="section-eyebrow">
+            OUR PORTFOLIO
+          </span>
+
+          <h1>
+            Ideas,
+            <span class="text-accent">
+              products,
+            </span>
+            and digital experiences.
+          </h1>
+
+          <p>
+            Explore our project concepts and technology
+            work. Real client projects can be added here as
+            they become available for public presentation.
+          </p>
+
+          <div class="hero-actions">
+
+            <a href="contact.html" class="btn btn-primary">
+
+              <span class="btn-text">
+                Start a Project
+              </span>
+
+              <span class="btn-icon">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                  <path d="M5 12h13"></path>
+
+                  <path d="m13 6 6 6-6 6"></path>
+
+                </svg>
+
+              </span>
+
+            </a>
+
+            <a href="#portfolio-projects" class="btn btn-secondary">
+
+              <span class="btn-text">
+                Explore Projects
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         Portfolio Projects
+         =================================================== -->
+
+    <section class="section section-dark" id="portfolio-projects">
+
+      <div class="container">
+
+        <div class="section-heading reveal-ready">
+
+          <span class="section-eyebrow">
+            SELECTED WORK
+          </span>
+
+          <h2 class="section-title">
+            Technology concepts built around real needs.
+          </h2>
+
+          <p class="section-description">
+            These entries represent project concepts and
+            solution directions. Verified client work can be
+            added as it becomes available.
+          </p>
+
+        </div>
+
+
+        <!-- =================================================
+             Portfolio Filters
+             ================================================= -->
+
+        <div class="portfolio-filters" role="tablist" aria-label="Portfolio Categories">
+
+          <button type="button" class="portfolio-filter-btn active" data-filter="all" aria-selected="true">
+            All
+          </button>
+
+          <button type="button" class="portfolio-filter-btn" data-filter="website" aria-selected="false">
+            Website
+          </button>
+
+          <button type="button" class="portfolio-filter-btn" data-filter="web-application" aria-selected="false">
+            Web Application
+          </button>
+
+          <button type="button" class="portfolio-filter-btn" data-filter="ai-automation" aria-selected="false">
+            AI Automation
+          </button>
+
+          <button type="button" class="portfolio-filter-btn" data-filter="mobile-app" aria-selected="false">
+            Mobile App
+          </button>
+
+        </div>
+
+
+        <!-- =================================================
+             Portfolio Grid
+             ================================================= -->
+
+        <div class="portfolio-grid" id="portfolio-grid">
+        </div>
+
+
+        <!-- =================================================
+             Empty State
+             ================================================= -->
+
+        <div class="portfolio-empty" id="portfolio-empty" hidden>
+
+          <div class="portfolio-empty-icon">
+            —
+          </div>
+
+          <h3>
+            No projects in this category yet.
+          </h3>
+
+          <p>
+            More projects will be added here as they become
+            available for presentation.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         Project Standards
+         =================================================== -->
+
+    <section class="section" id="portfolio-approach">
+
+      <div class="container">
+
+        <div class="section-heading reveal-ready">
+
+          <span class="section-eyebrow">
+            HOW WE BUILD
+          </span>
+
+          <h2 class="section-title">
+            Every project starts with the requirement.
+          </h2>
+
+          <p class="section-description">
+            The goal is not simply to make something look
+            good. The product should also work well, remain
+            maintainable, and support the intended use case.
+          </p>
+
+        </div>
+
+
+        <div class="portfolio-standards-grid">
+
+
+          <!-- Standard 01 -->
+
+          <article class="portfolio-standard-card reveal-ready">
+
+            <span class="portfolio-standard-number">
+              01
+            </span>
+
+            <h3>
+              Clear Requirements
+            </h3>
+
+            <p>
+              Understand the users, business process,
+              desired outcome, and important constraints
+              before development.
+            </p>
+
+          </article>
+
+
+          <!-- Standard 02 -->
+
+          <article class="portfolio-standard-card reveal-ready">
+
+            <span class="portfolio-standard-number">
+              02
+            </span>
+
+            <h3>
+              Practical Design
+            </h3>
+
+            <p>
+              Interfaces should remain clear, responsive,
+              accessible, and easy to understand.
+            </p>
+
+          </article>
+
+
+          <!-- Standard 03 -->
+
+          <article class="portfolio-standard-card reveal-ready">
+
+            <span class="portfolio-standard-number">
+              03
+            </span>
+
+            <h3>
+              Maintainable Code
+            </h3>
+
+            <p>
+              A good product should be structured so that
+              future changes and improvements remain
+              manageable.
+            </p>
+
+          </article>
+
+
+          <!-- Standard 04 -->
+
+          <article class="portfolio-standard-card reveal-ready">
+
+            <span class="portfolio-standard-number">
+              04
+            </span>
+
+            <h3>
+              Future Ready
+            </h3>
+
+            <p>
+              Architecture and technology choices should
+              leave room for future features, integrations,
+              and growth.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         Portfolio Technology
+         =================================================== -->
+
+    <section class="section section-dark" id="portfolio-technology">
+
+      <div class="container">
+
+        <div class="portfolio-tech-content reveal-ready">
+
+          <span class="section-eyebrow">
+            TECHNOLOGY
+          </span>
+
+          <h2 class="section-title">
+            The technology depends on the product.
+          </h2>
+
+          <p class="section-description">
+            We can work across web, mobile, backend, AI,
+            databases, cloud, and automation technologies
+            depending on the requirements of the project.
+          </p>
+
+        </div>
+
+
+        <!-- Technology Stack -->
+
+        <div class="tech-stack portfolio-tech-stack" id="tech-stack">
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         Future Portfolio
+         =================================================== -->
+
+    <section class="section" id="future-work">
+
+      <div class="container">
+
+        <div class="future-work-card reveal-ready">
+
+          <div class="future-work-content">
+
+            <span class="section-eyebrow">
+              GROWING PORTFOLIO
+            </span>
+
+            <h2>
+              More real-world projects will appear here.
+            </h2>
+
+            <p>
+              As projects are completed and approved for
+              public presentation, their screenshots,
+              technologies, descriptions, and relevant links
+              can be added to this portfolio.
+            </p>
+
+          </div>
+
+
+          <div class="future-work-action">
+
+            <a href="contact.html" class="btn btn-primary">
+
+              <span class="btn-text">
+                Work With Us
+              </span>
+
+              <span class="btn-icon">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                  <path d="M5 12h13"></path>
+
+                  <path d="m13 6 6 6-6 6"></path>
+
+                </svg>
+
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         CTA
+         =================================================== -->
+
+    <section class="cta-section" id="portfolio-cta">
+
+      <div class="container">
+
+        <div class="cta-inner reveal-ready">
+
+          <div class="cta-content">
+
+            <span class="section-eyebrow">
+              HAVE AN IDEA?
+            </span>
+
+            <h2>
+              Your project could be next.
+            </h2>
+
+            <p>
+              Tell us about your website, application,
+              software, AI, or automation requirement.
+            </p>
+
+          </div>
+
+
+          <div class="cta-action">
+
+            <a href="contact.html" class="btn btn-primary">
+
+              <span class="btn-text">
+                Start a Conversation
+              </span>
+
+              <span class="btn-icon">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                  <path d="M5 12h13"></path>
+
+                  <path d="m13 6 6 6-6 6"></path>
+
+                </svg>
+
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+  <!-- =====================================================
+       Footer
+       ===================================================== -->
+
+  <footer class="site-footer" id="site-footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+
+        <!-- Company -->
+
+        <div class="footer-company">
+
+          <!-- REPLACE: पुराने footer text-logo को actual logo image से replace करें -->
+
+          <a href="index.html" class="site-logo" aria-label="Abucer Prequer Tech Home">
+            <img src="assets/images/logo/abucer-prequer-logo-transparent.png" alt="Abucer Prequer Tech"
+              class="site-logo-image">
+          </a>
+
+          <p id="footer-description">
+            Digital & AI solutions for growing businesses.
+          </p>
+
+        </div>
+
+
+        <!-- Navigation -->
+
+        <div class="footer-column">
+
+          <h3>
+            Navigation
+          </h3>
+
+          <nav id="footer-nav" aria-label="Footer Navigation">
+          </nav>
+
+        </div>
+
+
+        <!-- Services -->
+
+        <div class="footer-column">
+
+          <h3>
+            Services
+          </h3>
+
+          <ul id="footer-services">
+          </ul>
+
+        </div>
+
+
+        <!-- Contact -->
+
+        <div class="footer-column">
+
+          <h3>
+            Contact
+          </h3>
+
+          <a id="footer-email" href="mailto:abcpqr241123@gmail.com">
+            abcpqr241123@gmail.com
+          </a>
+
+          <a id="footer-phone" href="tel:+917827728579">
+            +91 7827728579
+          </a>
+
+          <div id="footer-social" class="footer-social">
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Footer Bottom -->
+
+      <div class="footer-bottom">
+
+        <p>
+
+          ©
+          <span id="footer-year">
+            2027
+          </span>
+
+          <span id="footer-company-name">
+            Abucer Prequer Tech
+          </span>
+
+          . All rights reserved.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =====================================================
+       JavaScript
+       ===================================================== -->
+
+  <script src="assets/js/config.js"></script>
+
+  <script src="assets/js/components.js"></script>
+
+  <script src="data/portfolio.js"></script>
+
+  <script src="assets/js/main.js"></script>
+
+
+  <!-- =====================================================
+       Portfolio Filter
+  =================================================== -->
+  <script>
+    // REPLACE: Purana Portfolio filter/render wala inline <script> poora replace karein
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const grid = document.getElementById("portfolio-grid");
+      const emptyState = document.getElementById("portfolio-empty");
+      const filterButtons = document.querySelectorAll(".portfolio-filter-btn");
+
+      if (!grid) {
+        return;
+      }
+
+      const projects = Array.isArray(window.SITE_PORTFOLIO)
+        ? window.SITE_PORTFOLIO
+        : [];
+
+      function escapeHTML(value) {
+        return String(value ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+
+      function renderPortfolio(filter = "all") {
+
+        const filteredProjects =
+          filter === "all"
+            ? projects
+            : projects.filter(function (project) {
+              return String(project.categoryId || "").toLowerCase() === filter.toLowerCase();
+            });
+
+        if (!filteredProjects.length) {
+
+          grid.innerHTML = "";
+
+          if (emptyState) {
+            emptyState.hidden = false;
+          }
+
+          return;
+        }
+
+        if (emptyState) {
+          emptyState.hidden = true;
+        }
+
+        grid.innerHTML = filteredProjects.map(function (project) {
+
+          const name = escapeHTML(project.name);
+          const category = escapeHTML(project.category);
+          const description = escapeHTML(project.description);
+          const image = escapeHTML(project.image || "");
+          const status = escapeHTML(project.status || "Concept");
+          const technologies = Array.isArray(project.technologies)
+            ? project.technologies
+            : [];
+
+          return `
+          <article class="portfolio-card">
+
+            ${image
+              ? `
+                  <div class="portfolio-media">
+
+                    <img
+                      src="${image}"
+                      alt="${name}"
+                      class="portfolio-image"
+                      loading="lazy"
+                    >
+
+                  </div>
+                `
+              : `
+                  <div class="portfolio-media portfolio-placeholder">
+
+                    <span class="portfolio-placeholder-text">
+                      Concept Project
+                    </span>
+
+                  </div>
+                `
+            }
+
+            <div class="portfolio-body">
+
+              <span class="portfolio-category">
+                ${category}
+              </span>
+
+              <h3>
+                ${name}
+              </h3>
+
+              <p>
+                ${description}
+              </p>
+
+              ${technologies.length
+              ? `
+                    <div class="portfolio-technologies">
+                      ${technologies.map(function (technology) {
+                return `
+                          <span class="portfolio-tech">
+                            ${escapeHTML(technology)}
+                          </span>
+                        `;
+              }).join("")}
+                    </div>
+                  `
+              : ""
+            }
+
+              <span class="portfolio-status">
+                ${status}
+              </span>
+
+              <!-- ADD: View Details button -->
+              <div class="portfolio-card-actions">
+
+                <a href="project.html?id=${encodeURIComponent(project.id || "")}" class="btn btn-secondary portfolio-view-btn">
+                  View Details
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+        `;
+
+        }).join("");
+      }
+
+      filterButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+          const filter =
+            button.getAttribute("data-filter") || "all";
+
+          filterButtons.forEach(function (item) {
+            item.classList.remove("active");
+            item.setAttribute("aria-selected", "false");
+          });
+
+          button.classList.add("active");
+          button.setAttribute("aria-selected", "true");
+
+          renderPortfolio(filter);
+
+        });
+
+      });
+
+      // Initial Portfolio
+      renderPortfolio("all");
+
+    });
+
+  </script>
+
+
+</body>
+
+</html>
